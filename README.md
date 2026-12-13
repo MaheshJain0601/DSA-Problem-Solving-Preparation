@@ -93,6 +93,7 @@ Backup of all the leetcode questions which I practise and solved.
 | [3542-minimum-operations-to-convert-all-elements-to-zero](https://github.com/MaheshJain0601/DSA-Problem-Solving-Preparation/tree/master/3542-minimum-operations-to-convert-all-elements-to-zero) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/MaheshJain0601/DSA-Problem-Solving-Preparation/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 | [3719-longest-balanced-subarray-i](https://github.com/MaheshJain0601/DSA-Problem-Solving-Preparation/tree/master/3719-longest-balanced-subarray-i) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/MaheshJain0601/DSA-Problem-Solving-Preparation/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
 |  |
 | ------- |
@@ -332,6 +333,7 @@ Backup of all the leetcode questions which I practise and solved.
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/MaheshJain0601/DSA-Problem-Solving-Preparation/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2116-check-if-a-parentheses-string-can-be-valid](https://github.com/MaheshJain0601/DSA-Problem-Solving-Preparation/tree/master/2116-check-if-a-parentheses-string-can-be-valid) |
 | [3542-minimum-operations-to-convert-all-elements-to-zero](https://github.com/MaheshJain0601/DSA-Problem-Solving-Preparation/tree/master/3542-minimum-operations-to-convert-all-elements-to-zero) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/MaheshJain0601/DSA-Problem-Solving-Preparation/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Design
 |  |
 | ------- |
@@ -596,6 +598,7 @@ Backup of all the leetcode questions which I practise and solved.
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/MaheshJain0601/DSA-Problem-Solving-Preparation/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3169-count-days-without-meetings](https://github.com/MaheshJain0601/DSA-Problem-Solving-Preparation/tree/master/3169-count-days-without-meetings) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/MaheshJain0601/DSA-Problem-Solving-Preparation/tree/master/3517-smallest-palindromic-rearrangement-i) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/MaheshJain0601/DSA-Problem-Solving-Preparation/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Linked List
 |  |
 | ------- |
@@ -694,6 +697,7 @@ Backup of all the leetcode questions which I practise and solved.
 | [0380-insert-delete-getrandom-o1](https://github.com/MaheshJain0601/DSA-Problem-Solving-Preparation/tree/master/0380-insert-delete-getrandom-o1) |
 | [0381-insert-delete-getrandom-o1-duplicates-allowed](https://github.com/MaheshJain0601/DSA-Problem-Solving-Preparation/tree/master/0381-insert-delete-getrandom-o1-duplicates-allowed) |
 | [0973-k-closest-points-to-origin](https://github.com/MaheshJain0601/DSA-Problem-Solving-Preparation/tree/master/0973-k-closest-points-to-origin) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/MaheshJain0601/DSA-Problem-Solving-Preparation/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Recursion
 |  |
 | ------- |
