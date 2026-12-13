@@ -83,6 +83,7 @@ Backup of all the leetcode questions which I practise and solved.
 | [2187-minimum-time-to-complete-trips](https://github.com/MaheshJain0601/DSA-Problem-Solving-Preparation/tree/master/2187-minimum-time-to-complete-trips) |
 | [2227-sum-of-subarray-ranges](https://github.com/MaheshJain0601/DSA-Problem-Solving-Preparation/tree/master/2227-sum-of-subarray-ranges) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/MaheshJain0601/DSA-Problem-Solving-Preparation/tree/master/2300-successful-pairs-of-spells-and-potions) |
+| [2301-match-substring-after-replacement](https://github.com/MaheshJain0601/DSA-Problem-Solving-Preparation/tree/master/2301-match-substring-after-replacement) |
 | [2305-fair-distribution-of-cookies](https://github.com/MaheshJain0601/DSA-Problem-Solving-Preparation/tree/master/2305-fair-distribution-of-cookies) |
 | [2444-count-subarrays-with-fixed-bounds](https://github.com/MaheshJain0601/DSA-Problem-Solving-Preparation/tree/master/2444-count-subarrays-with-fixed-bounds) |
 | [2751-robot-collisions](https://github.com/MaheshJain0601/DSA-Problem-Solving-Preparation/tree/master/2751-robot-collisions) |
@@ -120,6 +121,7 @@ Backup of all the leetcode questions which I practise and solved.
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/MaheshJain0601/DSA-Problem-Solving-Preparation/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1110-delete-nodes-and-return-forest](https://github.com/MaheshJain0601/DSA-Problem-Solving-Preparation/tree/master/1110-delete-nodes-and-return-forest) |
 | [1386-cinema-seat-allocation](https://github.com/MaheshJain0601/DSA-Problem-Solving-Preparation/tree/master/1386-cinema-seat-allocation) |
+| [2301-match-substring-after-replacement](https://github.com/MaheshJain0601/DSA-Problem-Solving-Preparation/tree/master/2301-match-substring-after-replacement) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/MaheshJain0601/DSA-Problem-Solving-Preparation/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 | [2766-find-the-prefix-common-array-of-two-arrays](https://github.com/MaheshJain0601/DSA-Problem-Solving-Preparation/tree/master/2766-find-the-prefix-common-array-of-two-arrays) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/MaheshJain0601/DSA-Problem-Solving-Preparation/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -230,6 +232,7 @@ Backup of all the leetcode questions which I practise and solved.
 | [1717-maximum-score-from-removing-substrings](https://github.com/MaheshJain0601/DSA-Problem-Solving-Preparation/tree/master/1717-maximum-score-from-removing-substrings) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/MaheshJain0601/DSA-Problem-Solving-Preparation/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2116-check-if-a-parentheses-string-can-be-valid](https://github.com/MaheshJain0601/DSA-Problem-Solving-Preparation/tree/master/2116-check-if-a-parentheses-string-can-be-valid) |
+| [2301-match-substring-after-replacement](https://github.com/MaheshJain0601/DSA-Problem-Solving-Preparation/tree/master/2301-match-substring-after-replacement) |
 | [2390-removing-stars-from-a-string](https://github.com/MaheshJain0601/DSA-Problem-Solving-Preparation/tree/master/2390-removing-stars-from-a-string) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/MaheshJain0601/DSA-Problem-Solving-Preparation/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3713-longest-balanced-substring-i](https://github.com/MaheshJain0601/DSA-Problem-Solving-Preparation/tree/master/3713-longest-balanced-substring-i) |
@@ -781,4 +784,8 @@ Backup of all the leetcode questions which I practise and solved.
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/MaheshJain0601/DSA-Problem-Solving-Preparation/tree/master/0032-longest-valid-parentheses) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/MaheshJain0601/DSA-Problem-Solving-Preparation/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
